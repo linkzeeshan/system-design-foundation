@@ -13,8 +13,9 @@ This project is intended for students, software engineers, architects, technical
 | Learn system design from scratch | [Book 1: Foundations](books/foundations/System_Design_Foundations.md) |
 | Design a production system | [Book 2: Professional Handbook](books/professional-handbook/System_Design_Handbook.md) |
 | Practise or teach system design | [Book 3: Practitioner Workbook](books/practitioner-workbook/System_Design_Practitioner_Workbook.md) |
-| Develop a project with AI | [AI System Design Master](AI_SYSTEM_DESIGN_MASTER.md) + [Project Brief](templates/PROJECT_BRIEF_TEMPLATE.md) |
-| Download everything | [Complete package (ZIP)](downloads/System_Design_Complete_Package.zip) |
+| Start any new software project with AI | [First project prompt](ai-development/prompts/PROJECT_INITIALIZATION.md) + [AI System Design Master](AI_SYSTEM_DESIGN_MASTER.md) |
+| Choose a database | [Database Selection Guide](architecture/databases/README.md) |
+| Download the original books and templates | [Original package (ZIP)](downloads/System_Design_Complete_Package.zip) |
 
 ## One repeatable system design process
 
@@ -51,7 +52,7 @@ The goal is to solve the business problem with the fewest components and the lea
 
 1. Give the assistant the [master instructions](AI_SYSTEM_DESIGN_MASTER.md). If it cannot access GitHub directly, download or paste the Markdown file instead.
 2. Fill out the [project brief](templates/PROJECT_BRIEF_TEMPLATE.md) and supply it along with any authorized existing code.
-3. Use the starter prompt below. Review and approve the proposed design before implementation.
+3. Copy and paste the [complete project initialization prompt](ai-development/prompts/PROJECT_INITIALIZATION.md). Review and approve the proposed design before implementation.
 4. Keep project-specific decisions and evidence in the project repository; do not share secrets or client data in a public repository.
 
 > Read the System Design Foundation AI master instructions and my project brief. First inspect the existing project, if any. Identify consequential unknowns, estimate workload and costs, and propose the simplest viable architecture, with alternatives, data model, diagrams, security, failure handling and validation criteria. Wait for my design approval. After approval, build a working local vertical slice, test it, record real evidence and continue incrementally. Do not deploy externally, expose customer data or incur costs without authorization.
@@ -63,6 +64,12 @@ The goal is to solve the business problem with the fewest components and the lea
 - [Pattern selection and trade-offs](architecture/patterns/README.md)
 - [Reusable architecture diagrams](architecture/diagrams/README.md)
 - [Architecture, database and scaling decisions](architecture/decision-trees/README.md)
+- [Database selection by business and workload](architecture/databases/README.md)
+- [Messaging and event-driven architecture: RabbitMQ, Azure Service Bus, Event Grid, Event Hubs](architecture/messaging/README.md)
+- [AI architecture: model APIs, RAG, agents and Microsoft Foundry (Azure AI Foundry)](architecture/ai/README.md)
+- [Performance, capacity, scalability and reliability](architecture/performance/README.md)
+- [Security and privacy by design](architecture/security/README.md)
+- [Cloud infrastructure and Azure service selection](architecture/cloud/README.md)
 - [Architecture decision record template](templates/ARCHITECTURE_DECISION.md)
 - [Production readiness checklist](templates/PRODUCTION_READINESS.md)
 - [Case studies](case-studies/README.md)
